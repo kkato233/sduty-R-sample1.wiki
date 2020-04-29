@@ -69,7 +69,7 @@ dotnet run
 
 これでこのような画像が生成される
 
-![info.png](../../info.png)
+![info.png](../raw/master/info.png)
 
 ### うまくいかない場合
 
